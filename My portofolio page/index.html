@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sivaranjani | Portfolio</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root{
+    --bg:#0f172a;
+    --card:#1e293b;
+    --text:#f1f5f9;
+    --accent:#38bdf8;
+}
+
+body.light{
+    --bg:#f8fafc;
+    --card:#ffffff;
+    --text:#0f172a;
+    --accent:#6366f1;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    transition:0.4s;
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:var(--text);
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:var(--accent);
+}
+
+.toggle{
+    cursor:pointer;
+    padding:8px 15px;
+    border-radius:20px;
+    background:var(--card);
+}
+
+/* Hero */
+.hero{
+    text-align:center;
+    padding:100px 10%;
+}
+
+.hero img{
+    width:180px;
+    height:180px;
+    object-fit:cover;
+    border-radius:50%;
+    border:4px solid var(--accent);
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    transition:0.4s;
+    margin-bottom:20px;
+}
+
+.hero img:hover{
+    transform:scale(1.1);
+}
+
+/* Typing Effect */
+.typing{
+    font-size:28px;
+    border-right:3px solid var(--accent);
+    white-space:nowrap;
+    overflow:hidden;
+    width:0;
+    margin:auto;
+    animation:typing 4s steps(30,end) forwards, blink 0.7s infinite;
+}
+
+@keyframes typing{
+    to{width:100%;}
+}
+
+@keyframes blink{
+    50%{border-color:transparent;}
+}
+
+/* Sections */
+section{
+    padding:80px 10%;
+    text-align:center;
+}
+
+h2{
+    margin-bottom:30px;
+    color:var(--accent);
+}
+
+/* Cards */
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.card{
+    background:var(--card);
+    padding:25px;
+    width:260px;
+    border-radius:15px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* Contact Form */
+.contact-container{
+    display:flex;
+    justify-content:center;
+}
+
+.contact-form{
+    background:var(--card);
+    padding:40px;
+    border-radius:20px;
+    width:100%;
+    max-width:500px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.input-group{
+    position:relative;
+    margin-bottom:25px;
+}
+
+.input-group input,
+.input-group textarea{
+    width:100%;
+    padding:12px;
+    border:none;
+    outline:none;
+    border-radius:8px;
+    background:rgba(255,255,255,0.1);
+    color:var(--text);
+}
+
+.input-group label{
+    position:absolute;
+    left:12px;
+    top:12px;
+    pointer-events:none;
+    transition:0.3s;
+    opacity:0.7;
+}
+
+.input-group input:focus + label,
+.input-group input:valid + label,
+.input-group textarea:focus + label,
+.input-group textarea:valid + label{
+    top:-10px;
+    left:8px;
+    font-size:12px;
+    color:var(--accent);
+}
+
+.btn{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:25px;
+    background:var(--accent);
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* Responsive */
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>Sivaranjani.K</h1>
+    <ul>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="toggle" onclick="toggleMode()">Toggle Mode</div>
+</nav>
+
+<div class="hero">
+    <!-- 👇 YOUR IMAGE ADDED HERE -->
+    <img src="my pic.jpg" alt="">
+
+    <div class="typing">Frontend Developer & UI Creator</div>
+</div>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="cards">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">React</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>Modern responsive personal website.</p>
+        </div>
+        <div class="card">
+            <h3>E-commerce UI</h3>
+            <p>Online shopping frontend UI.</p>
+        </div>
+        <div class="card">
+            <h3>Login System</h3>
+            <p>User authentication design.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-container">
+        <form class="contact-form">
+            <div class="input-group">
+                <input type="text" required>
+                <label>Your Name</label>
+            </div>
+
+            <div class="input-group">
+                <input type="email" required>
+                <label>Email Address</label>
+            </div>
+
+            <div class="input-group">
+                <textarea rows="4" required></textarea>
+                <label>Your Message</label>
+            </div>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<script>
+function toggleMode(){
+    document.body.classList.toggle("light");
+}
+</script>
+
+</body>
+</html>

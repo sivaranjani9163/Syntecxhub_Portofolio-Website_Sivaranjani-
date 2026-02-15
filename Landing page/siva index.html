@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elevate</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#f8fafc;
+  color:#1f2937;
+  scroll-behavior:smooth;
+}
+
+/* NAV */
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 8%;
+  background:white;
+  position:fixed;
+  width:100%;
+  box-shadow:0 4px 20px rgba(0,0,0,0.05);
+  z-index:100;
+}
+
+nav h2{
+  color:#4f46e5;
+}
+
+nav ul{
+  display:flex;
+  gap:25px;
+  list-style:none;
+}
+
+nav a{
+  text-decoration:none;
+  color:#374151;
+  font-weight:500;
+}
+
+nav a:hover{
+  color:#4f46e5;
+}
+
+/* HERO */
+.hero{
+  padding:160px 8% 120px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:50px;
+}
+
+.hero-text{
+  flex:1;
+}
+
+.hero-text h1{
+  font-size:52px;
+  margin-bottom:20px;
+}
+
+.hero-text span{
+  color:#4f46e5;
+}
+
+.hero-text p{
+  font-size:18px;
+  color:#6b7280;
+  margin-bottom:30px;
+}
+
+.btn{
+  padding:14px 30px;
+  border:none;
+  border-radius:12px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.primary{
+  background:#4f46e5;
+  color:white;
+  box-shadow:0 10px 25px rgba(79,70,229,0.3);
+}
+
+.primary:hover{
+  transform:translateY(-4px);
+}
+
+.secondary{
+  margin-left:15px;
+  background:white;
+  border:2px solid #4f46e5;
+  color:#4f46e5;
+}
+
+.secondary:hover{
+  background:#4f46e5;
+  color:white;
+}
+
+.hero-img{
+  flex:1;
+}
+
+.hero-img img{
+  width:100%;
+  border-radius:20px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* STATS */
+.stats{
+  padding:80px 8%;
+  background:#4f46e5;
+  color:white;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:40px;
+  text-align:center;
+}
+
+.stats h2{
+  font-size:36px;
+}
+
+/* FEATURES */
+.features{
+  padding:100px 8%;
+}
+
+.features h2{
+  text-align:center;
+  margin-bottom:60px;
+  font-size:36px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:40px;
+}
+
+.card{
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 10px 40px rgba(0,0,0,0.05);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 20px 50px rgba(0,0,0,0.1);
+}
+
+/* CONTACT */
+.contact{
+  padding:100px 8%;
+  background:#eef2ff;
+  text-align:center;
+}
+
+form{
+  max-width:500px;
+  margin:40px auto 0;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+input,textarea{
+  padding:15px;
+  border-radius:12px;
+  border:1px solid #ddd;
+}
+
+input:focus,textarea:focus{
+  outline:none;
+  border-color:#4f46e5;
+}
+
+/* FOOTER */
+footer{
+  padding:30px;
+  text-align:center;
+  background:#111827;
+  color:white;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero{
+    flex-direction:column;
+    text-align:center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Elevate</h2>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h1>Take Your <span>Business Online</span></h1>
+    <p>We help brands build powerful digital experiences with modern web technologies.</p>
+    <button class="btn primary" onclick="goToContact()">Get Started</button>
+    <button class="btn secondary" onclick="goToFeatures()">Learn More</button>
+  </div>
+
+  <div class="hero-img">
+    <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" alt="Office">
+  </div>
+</section>
+
+<section class="stats">
+  <div>
+    <h2>120+</h2>
+    <p>Projects Completed</p>
+  </div>
+  <div>
+    <h2>98%</h2>
+    <p>Client Satisfaction</p>
+  </div>
+  <div>
+    <h2>5 Years</h2>
+    <p>Industry Experience</p>
+  </div>
+</section>
+
+<section class="features" id="features">
+  <h2>Our Services</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Web Development</h3>
+      <p>Modern responsive websites built with clean architecture.</p>
+    </div>
+    <div class="card">
+      <h3>UI/UX Design</h3>
+      <p>Minimal and attractive design for better user experience.</p>
+    </div>
+    <div class="card">
+      <h3>SEO Optimization</h3>
+      <p>Improve visibility and grow traffic organically.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <form onsubmit="submitForm(event)">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="4" placeholder="Message" required></textarea>
+    <button class="btn primary" type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 Elevate. All rights reserved.
+</footer>
+
+<script>
+function goToFeatures(){
+  document.getElementById("features").scrollIntoView({behavior:"smooth"});
+}
+
+function goToContact(){
+  document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+}
+
+function submitForm(e){
+  e.preventDefault();
+  alert("Message Sent Successfully!");
+}
+</script>
+
+</body>
+</html>
